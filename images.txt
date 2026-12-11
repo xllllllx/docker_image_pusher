@@ -5,7 +5,8 @@
 #nacos/nacos-server:v3.1.1
 #--platform=linux/arm64 bitnami/kafka-exporter:1.4.2
 #--platform=linux/arm64 enmotech/opengauss_exporter
---platform=linux/arm64 oliver006/redis_exporter
+#--platform=linux/arm64 oliver006/redis_exporter
+--platform=linux/arm64 prometheuscommunity/elasticsearch-exporter:v1.3.0
 
 #=======================kompose 转化docker文件到k8syaml====================
 #kompose
