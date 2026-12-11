@@ -3,7 +3,8 @@
 #apache/kafka:3.9.1
 #--platform=linux/arm64 nacos/nacos-server:v2.3.1-slim
 #nacos/nacos-server:v3.1.1
---platform=linux/arm64 bitnami/kafka-exporter:1.4.2
+#--platform=linux/arm64 bitnami/kafka-exporter:1.4.2
+--platform=linux/arm64 enmotech/opengauss_exporter
 
 #=======================kompose 转化docker文件到k8syaml====================
 #kompose
