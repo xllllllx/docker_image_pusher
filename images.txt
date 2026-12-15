@@ -7,7 +7,8 @@
 #--platform=linux/arm64 oliver006/redis_exporter
 #--platform=linux/arm64 prometheuscommunity/elasticsearch-exporter:v1.3.0
 #--platform=linux/arm64 chamilad/kibana-prometheus-exporter:v8.7.x.2 
-quay.io/prometheus/busybox-linux-arm64:latest
+prometheus-community/ipmi-exporter
+--platform=linux/arm64 prometheus-community/ipmi-exporter
 
 #=======================kompose 转化docker文件到k8syaml====================
 #kompose
