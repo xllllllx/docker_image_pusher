@@ -10,8 +10,9 @@
 #prometheus-community/ipmi-exporter
 #--platform=linux/arm64 prometheus-community/ipmi-exporter
 #vaporio/ipmi-simulator
-prometheuscommunity/postgres-exporter:v0.15.0
---platform=linux/arm64 prometheuscommunity/postgres-exporter:v0.15.0
+#prometheuscommunity/postgres-exporter:v0.15.0
+#--platform=linux/arm64 prometheuscommunity/postgres-exporter:v0.15.0
+chamilad/kibana-prometheus-exporter:v8.7.x.2
 
 #=======================kompose 转化docker文件到k8syaml====================
 #kompose
