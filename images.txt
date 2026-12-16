@@ -14,7 +14,7 @@
 #--platform=linux/arm64 prometheuscommunity/postgres-exporter:v0.15.0
 #chamilad/kibana-prometheus-exporter:v8.7.x.2
 #--platform=linux/arm64 chamilad/kibana-prometheus-exporter:v8.7.x.2
---platform=linux/arm64 superq/chrony-exporter
+--platform=linux/arm64 superq/chrony-exporter:v0.15.0
 
 #=======================kompose 转化docker文件到k8syaml====================
 #kompose
